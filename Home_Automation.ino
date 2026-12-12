@@ -22,9 +22,9 @@
   and update this mapping after testing.
 */
 
+#include "Secrets.h"
 #include <ESP8266WiFi.h>
 #include <BlynkSimpleEsp8266.h>
-#include "Secrets.h"
 
 const uint8_t relay1 = D1;
 const uint8_t relay2 = D2;
