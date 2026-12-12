@@ -92,9 +92,6 @@ ESP8266-IoT-Home-Automation/
 
 ![Four-channel relay circuit diagram](Circuit_Diagram.png)
 
-## Hardware prototype
-
-![Home automation hardware prototype](Hardware_Prototype.jpg)
 
 ## Blynk mobile dashboard
 
