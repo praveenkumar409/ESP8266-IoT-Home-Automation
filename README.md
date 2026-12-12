@@ -69,7 +69,6 @@ ESP8266-IoT-Home-Automation/
 ├── Secrets.example.h
 ├── Circuit_Diagram.png
 ├── Blynk_Dashboard (1).jpg
-├── Hardware_Prototype.jpg
 ├── README.md
 ├── LICENSE
 └── .gitignore
