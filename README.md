@@ -26,6 +26,11 @@ Blynk mobile app -> Internet -> Wi-Fi router
                           |    |    |    |
                         Loads / appliances
 ```
+## Architecture Diagram
+
+![ESP8266 IoT Home Automation Architecture](Architecture.png)
+
+This diagram illustrates the system architecture and the four-channel relay control flow.
 
 ## Pin connections
 
